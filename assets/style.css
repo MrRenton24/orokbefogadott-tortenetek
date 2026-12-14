@@ -204,3 +204,15 @@ p { margin: 0 0 1.1rem; }
 .site-footer .wrap { display: flex; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
 .site-footer p { margin: 0 0 .4rem; }
 .site-footer a { color: var(--muted); }
+
+/* Fotók */
+.photo { margin: 0; }
+.photo img { display: block; width: 100%; height: auto; background: #e8e3da; }
+.photo figcaption {
+  font-family: var(--sans);
+  font-size: .8rem;
+  color: var(--muted);
+  padding-top: .6rem;
+}
+.photo-wide { max-width: var(--wide); margin: 3rem auto 0; padding: 0 1.5rem; }
+.photo-inline { margin: 2rem 0 2.5rem; }
