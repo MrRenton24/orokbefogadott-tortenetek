@@ -216,3 +216,8 @@ p { margin: 0 0 1.1rem; }
 }
 .photo-wide { max-width: var(--wide); margin: 3rem auto 0; padding: 0 1.5rem; }
 .photo-inline { margin: 2rem 0 2.5rem; }
+
+/* MMA-logó a láblécben */
+.footer-support { display: flex; gap: 1.25rem; align-items: flex-start; max-width: 38rem; }
+.mma-logo { width: 120px; height: auto; flex: none; display: block; }
+@media (max-width: 520px) { .footer-support { flex-direction: column; } }
