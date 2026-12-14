@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://orokbefogadott-tortenetek.hu/sitemap.xml
